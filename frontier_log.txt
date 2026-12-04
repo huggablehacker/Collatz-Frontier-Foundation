@@ -1,18 +1,18 @@
 COLLATZ FRONTIER — NIGHTLY STATUS REPORT
 ========================================================================
-Report generated : 2026-12-03 01:00:00 UTC  (2026-12-02 20:00:00 EST)
+Report generated : 2026-12-04 01:00:00 UTC  (2026-12-03 20:00:00 EST)
 Repository       : https://github.com/huggablehacker/Collatz-Frontier-Foundation
 
 FRONTIER
 ------------------------------------------------------------------------
-  Next n to test   : 295147986663270041857
-  Offset from 2^68 : +81,483,917,216,001
-  Numbers covered  : ~91,045,150,668,000
-  Odd tested       : 45,522,575,334,000
+  Next n to test   : 295147986902222041857
+  Offset from 2^68 : +81,722,869,216,001
+  Numbers covered  : ~91,287,418,668,000
+  Odd tested       : 45,643,709,334,000
 
 PROGRESS
 ------------------------------------------------------------------------
-  Chunks completed : 60,423,172
+  Chunks completed : 60,483,739
   Chunk size       : 2,000,000 odd numbers
   FAILs found      : 0  (none — conjecture holds for all tested)
 
@@ -25,13 +25,13 @@ TOP 10 WORKERS (all-time)
    1. ITS-SL23-3890                 [0bd2c1bb…]
       tested=10,966,975,988,000  chunks=13,084,589  avg= 5,523,598/sec
    2. Collatz-Frontier-Worker0      [2b2037b2…]
-      tested=9,740,587,500,000  chunks=12,748,014  avg=   459,558/sec
+      tested=9,780,421,500,000  chunks=12,767,931  avg=   459,571/sec
    3. Collatz-Frontier-Worker1      [1bc56ada…]
-      tested=9,609,960,500,000  chunks=13,402,516  avg=   453,530/sec
+      tested=9,645,070,500,000  chunks=13,420,071  avg=   453,345/sec
    4. Collatz-Frontier-Worker2      [f65182fc…]
-      tested=9,397,605,500,000  chunks=13,298,533  avg=   443,431/sec
+      tested=9,423,225,500,000  chunks=13,311,343  avg=   442,840/sec
    5. Collatz-Frontier-Worker3      [ac276d4f…]
-      tested=5,807,404,500,000  chunks=7,888,269  avg=   318,634/sec
+      tested=5,827,974,500,000  chunks=7,898,554  avg=   318,295/sec
    6. Sanhao electronic             [f60c6afe…]
       tested=      2,346,000  chunks=   1,173  avg=    66,249/sec
 
