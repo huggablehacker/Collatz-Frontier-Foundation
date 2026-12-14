@@ -1,37 +1,37 @@
 {
-  "next_n": 295147989224546041857,
+  "next_n": 295147989494418041857,
   "chunk_size": 2000000,
-  "chunks_issued": 61073187,
-  "chunks_done": 61067701,
-  "total_tested": 46811633334000,
+  "chunks_issued": 61140655,
+  "chunks_done": 61135169,
+  "total_tested": 46946569334000,
   "fails": 0,
   "worker_stats": {
     "1bc56ada-8d9d-4c94-bc04-ef358eb54b94": {
       "name": "Collatz-Frontier-Worker1",
-      "chunks": 13578131,
-      "tested": 9961190500000,
+      "chunks": 13597417,
+      "tested": 9999762500000,
       "fails": 0,
-      "total_sec": 22050567.69376707,
+      "total_sec": 22136706.900761127,
       "first_seen": "2026-03-31 00:31:22",
-      "last_seen": "2026-12-13 00:59:58"
+      "last_seen": "2026-12-14 00:59:58"
     },
     "2b2037b2-852b-424e-b91e-230acaccdf2a": {
       "name": "Collatz-Frontier-Worker0",
-      "chunks": 12955017,
-      "tested": 10154593500000,
+      "chunks": 12976573,
+      "tested": 10197705500000,
       "fails": 0,
-      "total_sec": 22056538.110901356,
+      "total_sec": 22142657.630232334,
       "first_seen": "2026-03-31 00:31:22",
-      "last_seen": "2026-12-13 00:59:58"
+      "last_seen": "2026-12-14 00:59:59"
     },
     "f65182fc-99da-4cb9-8a57-f7832dcecd46": {
       "name": "Collatz-Frontier-Worker2",
-      "chunks": 13452896,
-      "tested": 9706331500000,
+      "chunks": 13468435,
+      "tested": 9737409500000,
       "fails": 0,
-      "total_sec": 22054628.792320013,
+      "total_sec": 22140809.67541027,
       "first_seen": "2026-03-31 00:31:22",
-      "last_seen": "2026-12-13 00:59:57"
+      "last_seen": "2026-12-14 00:59:57"
     },
     "0bd2c1bb-ed26-43ac-84a1-2dbbc54333a8": {
       "name": "ITS-SL23-3890",
@@ -44,12 +44,12 @@
     },
     "ac276d4f-178f-44a9-8b34-448b3e7034df": {
       "name": "Collatz-Frontier-Worker3",
-      "chunks": 7995817,
-      "tested": 6022500500000,
+      "chunks": 8006904,
+      "tested": 6044674500000,
       "fails": 0,
-      "total_sec": 19065189.506695747,
+      "total_sec": 19149052.32434082,
       "first_seen": "2026-04-21 16:40:41",
-      "last_seen": "2026-12-13 00:59:56"
+      "last_seen": "2026-12-14 00:59:57"
     },
     "f60c6afe-09e0-4568-8eea-3abb86199bb6": {
       "name": "Sanhao electronic",
@@ -87,21 +87,21 @@
       "hostname": "Collatz-Frontier-Worker2",
       "ip": "164.92.83.33",
       "first_seen": "2026-03-31 00:31:21",
-      "last_seen": "2026-12-13 00:59:57"
+      "last_seen": "2026-12-14 00:59:57"
     },
     "1bc56ada-8d9d-4c94-bc04-ef358eb54b94": {
       "name": "Collatz-Frontier-Worker1",
       "hostname": "Collatz-Frontier-Worker1",
       "ip": "64.23.159.163",
       "first_seen": "2026-03-31 00:31:21",
-      "last_seen": "2026-12-13 00:59:58"
+      "last_seen": "2026-12-14 00:59:58"
     },
     "2b2037b2-852b-424e-b91e-230acaccdf2a": {
       "name": "Collatz-Frontier-Worker0",
       "hostname": "Collatz-Frontier-Worker0",
       "ip": "164.92.65.173",
       "first_seen": "2026-03-31 00:31:21",
-      "last_seen": "2026-12-13 00:59:58"
+      "last_seen": "2026-12-14 00:59:59"
     },
     "0bd2c1bb-ed26-43ac-84a1-2dbbc54333a8": {
       "name": "ITS-SL23-3890",
@@ -115,7 +115,7 @@
       "hostname": "Collatz-Frontier-Worker3",
       "ip": "159.223.171.127",
       "first_seen": "2026-04-21 16:40:38",
-      "last_seen": "2026-12-13 00:59:56"
+      "last_seen": "2026-12-14 00:59:57"
     },
     "f60c6afe-09e0-4568-8eea-3abb86199bb6": {
       "name": "@sanhao2",
