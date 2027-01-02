@@ -1,18 +1,18 @@
 COLLATZ FRONTIER — NIGHTLY STATUS REPORT
 ========================================================================
-Report generated : 2027-01-01 01:00:00 UTC  (2026-12-31 20:00:00 EST)
+Report generated : 2027-01-02 01:00:00 UTC  (2027-01-01 20:00:00 EST)
 Repository       : https://github.com/huggablehacker/Collatz-Frontier-Foundation
 
 FRONTIER
 ------------------------------------------------------------------------
-  Next n to test   : 295147994362314041857
-  Offset from 2^68 : +89,182,961,216,001
-  Numbers covered  : ~98,778,478,668,000
-  Odd tested       : 49,389,239,334,000
+  Next n to test   : 295147994648906041857
+  Offset from 2^68 : +89,469,553,216,001
+  Numbers covered  : ~99,065,070,668,000
+  Odd tested       : 49,532,535,334,000
 
 PROGRESS
 ------------------------------------------------------------------------
-  Chunks completed : 62,356,504
+  Chunks completed : 62,428,152
   Chunk size       : 2,000,000 odd numbers
   FAILs found      : 0  (none — conjecture holds for all tested)
 
@@ -23,15 +23,15 @@ MILESTONE CROSSINGS
 TOP 10 WORKERS (all-time)
 ------------------------------------------------------------------------
    1. Collatz-Frontier-Worker0      [2b2037b2…]
-      tested=10,979,949,500,000  chunks=13,367,695  avg=   463,429/sec
+      tested=11,022,021,500,000  chunks=13,388,731  avg=   463,519/sec
    2. ITS-SL23-3890                 [0bd2c1bb…]
       tested=10,966,975,988,000  chunks=13,084,589  avg= 5,523,598/sec
    3. Collatz-Frontier-Worker1      [1bc56ada…]
-      tested=10,738,660,500,000  chunks=13,966,866  avg=   453,355/sec
+      tested=10,784,604,500,000  chunks=13,989,838  avg=   453,644/sec
    4. Collatz-Frontier-Worker2      [f65182fc…]
-      tested=10,252,601,500,000  chunks=13,726,031  avg=   432,738/sec
+      tested=10,283,793,500,000  chunks=13,741,627  avg=   432,481/sec
    5. Collatz-Frontier-Worker3      [ac276d4f…]
-      tested=6,451,010,500,000  chunks=8,210,072  avg=   312,267/sec
+      tested=6,475,098,500,000  chunks=8,222,116  avg=   312,168/sec
    6. Sanhao electronic             [f60c6afe…]
       tested=      2,346,000  chunks=   1,173  avg=    66,249/sec
 
